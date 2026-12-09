@@ -2,7 +2,7 @@
 
 Standard library only, fully deterministic. ETH traded near $1,428
 after a $1,467.20 high; direction, checkable catalyst and exact
-invalidation are consistent with each other.
+invalidation level are consistent with each other.
 """
 
 import os
