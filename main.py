@@ -1,13 +1,17 @@
-"""ETH $1,374 After FOMC — one line for make.fun bounty u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4.
+"""ETH $1,374 After FOMC — one price call for make.fun.
 
-Standard library only. Fully deterministic: the same bytes on every run.
-ETH traded near $1,428 after a $1,467.20 high; direction, checkable catalyst and exact invalidation are consistent.
+Standard library only, fully deterministic. ETH traded near $1,428
+after a $1,467.20 high; direction, checkable catalyst and exact
+invalidation are consistent with each other.
 """
 
 import os
 from pathlib import Path
 
-LINE = 'ETH drops to $1,374 tomorrow after a hawkish Dec 9 FOMC hold extends spot ETF outflows; invalidated by a close above $1,467.20.'
+LINE = (
+    "ETH drops to $1,374 tomorrow after a hawkish Dec 9 FOMC hold "
+    "extends spot ETF outflows; invalidated by a close above $1,467.20."
+)
 MAX_CHARS = 240
 
 
